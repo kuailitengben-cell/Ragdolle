@@ -1,0 +1,6 @@
+{
+  "name": "RAGDOLL CHAOS",
+  "description": "3D physics-driven ragdoll action game where accidents, stunt combos, body-part damage, and chaotic physics collisions rule the leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
